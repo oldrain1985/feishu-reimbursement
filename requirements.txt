@@ -1,0 +1,16 @@
+# 飞书报销助手依赖
+
+# 阿里百炼 SDK
+dashscope>=1.14.0
+
+# HTTP 请求
+requests>=2.28.0
+
+# Web 服务（机器人事件处理）
+flask>=2.3.0
+
+# PDF 生成
+reportlab>=4.0.0
+
+# 可选：图片处理
+# Pillow>=9.0.0
